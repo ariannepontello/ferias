@@ -1,0 +1,10 @@
+salario = float(input("Digite seu salário: "))
+meses = int(input("Digite a quantidade de meses trabalhados: "))
+
+valor_mes = salario / 12
+ferias = 0
+
+for i in range(meses):
+    ferias += valor_mes
+
+print(f"Férias proporcionais: R$ {ferias:.2f}")
